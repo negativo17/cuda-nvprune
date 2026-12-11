@@ -8,7 +8,7 @@
 
 Name:           %(echo %real_name | tr '_' '-')
 Epoch:          1
-Version:        13.5.37
+Version:        13.5.76
 Release:        1%{?dist}
 Summary:        CUDA nvprune
 License:        CUDA Toolkit
@@ -41,6 +41,9 @@ install -m 0755 -p -D bin/nvprune %{buildroot}%{_bindir}/nvprune
 %{_bindir}/nvprune
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.76-1
+- Update to 13.5.76.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.37-1
 - Update to 13.5.37.
 
